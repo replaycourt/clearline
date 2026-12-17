@@ -22,9 +22,9 @@ updates are approved and sent by Support in Jira.
 
 ## 1. Connect (once)
 
-1. **Admin (once per site):** an organisation admin opens admin.atlassian.com → *Apps* → *Sites*
-   → your site → *Connected apps* → **Clearline** → *Tools* and enables the Clearline tools for
-   external MCP clients. They are off by default.
+1. **Admin (once per site):** an organisation admin opens admin.atlassian.com → your site’s
+   settings → *Connected apps* → **Clearline** → *View app details* → *Tools* → **Enable tools**,
+   so external MCP clients may use the Clearline tools. They are off by default.
 2. **Add the server** to your client. Claude Code:
 
    ```bash
